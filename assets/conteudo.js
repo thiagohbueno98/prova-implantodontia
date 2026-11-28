@@ -205,6 +205,7 @@ const AULAS = [
       <li><b>Jateamento</b> (partículas de óxido de alumínio, TiO₂…), <b>ataque ácido</b> (HCl, H₂SO₄, HF), a combinação dos dois (<b>SLA</b>), <b>anodização/oxidação</b>, recobrimento com <b>hidroxiapatita</b> (risco de delaminação) e superfícies <b>hidrofílicas</b> (“ativas”).</li>
       <li>Superfície tratada → retém mais fibrina (osteocondução), mais BIC, osseointegração <b>mais rápida</b> → permite carga mais cedo. Mas se ficar <b>exposta</b> na boca, acumula mais biofilme (pior na peri-implantite).</li>
     </ul>
+    <div class="figslot" data-fig="art-superficies-mev"></div>
   </section>
 
   <section class="sec">
@@ -237,7 +238,7 @@ const AULAS = [
       <tr><td><b>Kit cirúrgico</b></td><td>Brocas (lança, helicoidal 2,0, piloto 2/3, helicoidal 3,0, escareador), macho de rosca, medidor de profundidade, pino paralelizador, chaves e catraca.</td></tr>
     </tbody></table>
     <div class="trap"><b>Pegadinha clássica:</b> confundir <b>tapa-implante</b> (submerso, 2 estágios) com <b>cicatrizador</b> (exposto, transmucoso). E confundir <b>transferente</b> (vai na boca durante a moldagem) com <b>análogo</b> (vai no modelo).</div>
-    <div class="figslot" data-fig="implante-pilar-coroa"></div>
+    <div class="figslot" data-fig="implante-pilar-coroa art-cicatrizadores"></div>
   </section>`,
   pegadinhas: [
     "Rugosidade ideal é a MODERADA (Sa 1–2 µm), não a máxima: acima de 2 µm a resposta não melhora.",
@@ -438,6 +439,7 @@ const AULAS = [
       </ul></div>
     </div>
     <p><b>Implicação:</b> osso <b>D1</b> = risco de superaquecimento (usar macho de rosca e muita irrigação). Osso <b>D4</b> = pouca estabilidade (subinstrumentar, implante cônico, esperar mais para carregar).</p>
+    <div class="figslot" data-fig="art-lekholm-zarb"></div>
   </section>
 
   <section class="sec">
@@ -549,6 +551,7 @@ const AULAS = [
       <li><b>Sem retalho (flapless)</b>: menos dor e edema, mas sem visão direta do osso e exige mucosa queratinizada.</li>
     </ul>
     <div class="trap"><b>Precisão não é perfeita:</b> revisões mostram desvios médios em torno de 1 mm na entrada, ~1,5 mm no ápice e alguns graus de angulação. Por isso a margem de segurança de ~2 mm das estruturas nobres continua valendo na cirurgia guiada.</div>
+    <div class="figslot" data-fig="art-guia-cirurgico"></div>
   </section>
 
   <section class="sec">

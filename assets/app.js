@@ -262,7 +262,14 @@ function viewHome(el) {
       ${d >= 0 ? `<div class="count"><b>${d}</b><span>${d === 1 ? 'dia' : 'dias'} até 07/12</span></div>` : ''}</div>
     <div class="stats"><div class="stat"><small>Respondidas</small><b>${s.ans}/${s.tot}</b></div><div class="stat"><small>Acerto</small><b>${pct(s.ok, s.ans)}%</b></div><div class="stat"><small>Erros para revisar</small><b>${s.bad}</b></div><div class="stat"><small>Flashcards “sei”</small><b>${Object.keys(known).length}/${nCards}</b></div></div>
     <div class="btns" style="margin-top:16px">${next ? `<a class="btn pri" href="#tema-${next.i}-${next.st.ans ? 'questoes' : 'resumo'}">${next.st.ans ? 'Continuar' : 'Começar'}: ${next.m.id} →</a>` : '<a class="btn pri" href="#simulado">Fazer um simulado →</a>'}<a class="btn" href="#numeros">🔢 Números que caem</a>${s.bad ? `<a class="btn" href="#erros">Revisar ${s.bad} erro(s)</a>` : ''}${weak ? `<a class="btn" href="#tema-${weak.i}-resumo">Ponto fraco: ${weak.m.id} (${pct(weak.st.ok, weak.st.ans)}%)</a>` : ''}</div></div>
-  <div class="trap"><b>Prioridades para o exame:</b> (1) <b>osseointegração</b>, critérios de sucesso e dente × implante; (2) <b>conexões</b> e nomenclatura dos componentes; (3) <b>distâncias e planejamento</b> (1,5 / 3 / 2 mm, densidade óssea); (4) <b>moldagem aberta × fechada</b> e modelo de trabalho; (5) <b>cirurgia</b> (47 °C, sequência de brocas, protocolos de carga); (6) <b>prótese</b> cimentada × parafusada e provisórios; (7) <b>mucosite × peri-implantite</b>.</div>
+  <div class="trap"><b>Prioridades para o exame:</b><ol class="prio">
+    <li><b>Osseointegração</b>, critérios de sucesso e dente × implante</li>
+    <li><b>Conexões</b> e nomenclatura dos componentes</li>
+    <li><b>Distâncias e planejamento</b> (1,5 / 3 / 2 mm, densidade óssea)</li>
+    <li><b>Moldagem aberta × fechada</b> e modelo de trabalho</li>
+    <li><b>Cirurgia</b> (47 °C, sequência de brocas, protocolos de carga)</li>
+    <li><b>Prótese</b> cimentada × parafusada e provisórios</li>
+    <li><b>Mucosite × peri-implantite</b></li></ol></div>
   <h3 class="h2">Roteiro sugerido para cada tema</h3>
   <ol class="how"><li><b>Resumo</b>: leia a ideia central e as pegadinhas.</li><li><b>Laboratório</b>: use os simuladores e os jogos de ordenar etapas.</li><li><b>Flashcards</b>: números e definições na ponta da língua.</li><li><b>Questões</b>: resolva e leia o comentário de cada erro.</li><li><b>Simulado</b>: misture temas, com cronômetro.</li></ol>
   <h3 class="h2">Temas</h3>

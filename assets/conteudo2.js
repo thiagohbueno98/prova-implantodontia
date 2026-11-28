@@ -92,7 +92,7 @@ AULAS.push(
       <li>Instalar <b>cicatrizador</b> de altura adequada (1–2 mm acima da mucosa); radiografia para conferir o assentamento.</li>
       <li>Aguardar a cicatrização do tecido mole antes da moldagem de transferência (no cronograma de agosto: reabertura → controle pós-operatório e remoção de sutura → moldagem de transferência).</li>
     </ol>
-    <div class="figslot" data-fig="cicatrizadores-ponte"></div>
+    <div class="figslot" data-fig="art-tapa-implante cicatrizadores-ponte"></div>
   </section>`,
   pegadinhas: [
     "47 °C por 1 minuto = limite para necrose óssea (não 37 °C, não 60 °C).",
@@ -151,6 +151,8 @@ AULAS.push(
       <tr><td>Precisão</td><td>Menor (erro de reposicionamento)</td><td><b>Maior</b>, especialmente com múltiplos e divergentes (ferulizar)</td></tr>
       <tr><td>Indicação</td><td><b>Pouca abertura bucal</b>, espaço interoclusal reduzido, posterior, unitários paralelos</td><td>Múltiplos implantes, protocolo, implantes angulados, quando a passividade é crítica</td></tr>
     </tbody></table>
+    <div class="figslot" data-fig="art-moldagem-posts art-moldagem-caps"></div>
+    <div class="figslot" data-fig="art-moldagem-tecnicas"></div>
   </section>
 
   <section class="sec">
@@ -450,7 +452,7 @@ AULAS.push(
       <li>A peri-implantite costuma progredir <b>mais rápido</b> que a periodontite e forma defeito em <b>cratera</b> circunferencial.</li>
       <li><b>Radiografia de base</b> na instalação da prótese (e após 1 ano) é a referência para comparar depois.</li>
     </ul>
-    <div class="figslot" data-fig="periimplantite-fumante"></div>
+    <div class="figslot" data-fig="art-mucosite periimplantite-fumante"></div>
   </section>
 
   <section class="sec">

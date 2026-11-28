@@ -12,6 +12,13 @@ Site estático de estudo para o exame anual de Implantodontia, no mesmo formato 
 
 O progresso fica salvo no navegador (localStorage).
 
+## Imagens
+
+As fotos, radiografias e figuras em `assets/img/` vêm do Wikimedia Commons e de
+artigos de acesso aberto (licença CC BY, obtidos pelo repositório aberto do PMC).
+Autor, licença e link da fonte aparecem na legenda de cada imagem
+(lista completa em `assets/imagens.js`).
+
 ## Rodar localmente
 
 Abra `index.html` no navegador. Não há build nem dependências.
