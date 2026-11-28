@@ -31,9 +31,10 @@ html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 Inter,syst
 (function () {
   var META = {"salt":"8rjGlIrPyT/AjEjWkgnRIw==","iter":250000}, KEY = 'implanto_site_key', key = null, site = null, cache = {};
   var u8 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
-  function get(p) { return fetch(p).then(function (r) { if (!r.ok) throw new Error(p); return r.arrayBuffer(); }); }
+  function get(p, fresh) { return fetch(p, fresh ? { cache: 'no-cache' } : undefined).then(function (r) { if (!r.ok) throw new Error(p); return r.arrayBuffer(); }); }
   function open(buf) { var b = new Uint8Array(buf); return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, key, b.slice(12)); }
-  async function load() { site = JSON.parse(new TextDecoder().decode(await open(await get('site.bin')))); }
+  // no-cache: o navegador sempre confere com o servidor se o site mudou (o GitHub Pages manda guardar por 10 min)
+  async function load() { site = JSON.parse(new TextDecoder().decode(await open(await get('site.bin', true)))); }
   window.__asset = function (p) {
     var a = site && site.assets[p]; if (!a) return Promise.resolve(p);
     if (!cache[p]) cache[p] = get('x/' + a[0] + '.bin').then(open).then(function (b) { return URL.createObjectURL(new Blob([b], { type: a[1] })); });
