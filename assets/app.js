@@ -74,7 +74,14 @@ const FIGLIB = {
       <rect x="70" y="20" width="40" height="30" rx="3" class="abut"/><path d="M70 50 L110 50 L110 180 Q90 194 70 180 Z" class="imp"/>
       <text x="90" y="14" class="ptl" text-anchor="middle">${t}</text></svg></div>`).join('')}</div><p class="figcap">Mucosite: inflamação só da mucosa (vermelho). Peri-implantite: inflamação + perda óssea em cratera.</p>`
 };
-function fillFigs(el) { $$('.figslot', el).forEach(s => { const f = FIGLIB[s.dataset.fig]; if (f) s.innerHTML = f(); }); }
+function fillFigs(el) {
+  $$('.figslot', el).forEach(s => {
+    const f = FIGLIB[s.dataset.fig];
+    if (f) { s.innerHTML = f(); return; }
+    const ks = s.dataset.fig.split(/\s+/).filter(k => typeof REFIMG !== 'undefined' && REFIMG[k]);
+    if (ks.length) s.innerHTML = ks.length > 1 ? `<div class="refgrid">${ks.map(refFig).join('')}</div>` : refFig(ks[0]);
+  });
+}
 
 /* =====================================================================
    QUESTÕES

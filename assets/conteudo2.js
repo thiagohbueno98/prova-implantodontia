@@ -92,6 +92,7 @@ AULAS.push(
       <li>Instalar <b>cicatrizador</b> de altura adequada (1–2 mm acima da mucosa); radiografia para conferir o assentamento.</li>
       <li>Aguardar a cicatrização do tecido mole antes da moldagem de transferência (no cronograma de agosto: reabertura → controle pós-operatório e remoção de sutura → moldagem de transferência).</li>
     </ol>
+    <div class="figslot" data-fig="cicatrizadores-ponte"></div>
   </section>`,
   pegadinhas: [
     "47 °C por 1 minuto = limite para necrose óssea (não 37 °C, não 60 °C).",
@@ -225,6 +226,7 @@ AULAS.push(
       <div class="box"><b>Fixas</b><br>Unitária, prótese parcial fixa e <b>protocolo</b> (fixa total, parafusada).</div>
       <div class="box"><b>Removível implantorretida</b><br><b>Overdenture</b>: bola/O-ring, Locator ou barra-clipe. Precisa de troca periódica das peças de retenção.</div>
     </div>
+    <div class="figslot" data-fig="overdenture-bola overdenture-barra"></div>
   </section>
 
   <section class="sec">
@@ -238,6 +240,7 @@ AULAS.push(
         <li>− <b>Excesso de cimento</b> → peri-implantite; difícil remover; precisa de altura de pilar</li></ul></div>
     </div>
     <p>Tendência atual: <b>parafusada sempre que a posição do implante permitir</b>; quando cimentar, margem próxima da mucosa (ou pilar personalizado) e remoção meticulosa do cimento.</p>
+    <div class="figslot" data-fig="periimplantite-cimento"></div>
   </section>
 
   <section class="sec">
@@ -255,6 +258,7 @@ AULAS.push(
       <li><b>Unitária = antirrotacional</b>; <b>múltipla esplintada = rotacional</b> (o hexágono impediria o assentamento se os implantes não forem paralelos).</li>
       <li>Apertar com <b>torquímetro</b> no valor do fabricante (geralmente 20–35 Ncm) e <b>reapertar após alguns minutos</b>, porque parte da pré-carga se perde no assentamento das superfícies.</li>
     </ul>
+    <div class="figslot" data-fig="pilares-multiunit"></div>
   </section>
 
   <section class="sec">
@@ -369,6 +373,7 @@ AULAS.push(
     <h3><span class="n">5</span> Cantilever e passividade no protocolo</h3>
     <p>Regra prática: cantilever distal de até ~<b>1,5 × a distância A-P</b> na mandíbula (menor na maxila, osso menos denso). Implantes mais espalhados (A-P maior, distais inclinados no All-on-4) permitem cantilever maior.</p>
     <p><b>Passividade:</b> estrutura que não assenta passivamente gera tensões contínuas (afrouxamento, fratura de parafuso, perda óssea). Testes: <b>teste do parafuso único</b> (Sheffield — apertar um parafuso distal e observar desadaptação do outro lado), radiografia, sensação tátil ao apertar.</p>
+    <div class="figslot" data-fig="protocolo-rx-all-on"></div>
   </section>`,
   pegadinhas: [
     "Implante não tem ligamento: menos propriocepção e carga concentrada na crista cervical.",
@@ -445,6 +450,7 @@ AULAS.push(
       <li>A peri-implantite costuma progredir <b>mais rápido</b> que a periodontite e forma defeito em <b>cratera</b> circunferencial.</li>
       <li><b>Radiografia de base</b> na instalação da prótese (e após 1 ano) é a referência para comparar depois.</li>
     </ul>
+    <div class="figslot" data-fig="periimplantite-fumante"></div>
   </section>
 
   <section class="sec">
@@ -465,6 +471,7 @@ AULAS.push(
       <div class="box"><b>Mecânicas</b><ul><li><b>Afrouxamento do parafuso</b> (a mais comum; HE unitário)</li><li>Fratura do parafuso, do pilar ou (raro) do implante</li><li>Lascamento da cerâmica (<i>chipping</i>), fratura/desgaste da resina do protocolo</li><li>Perda de retenção da overdenture (trocar O-ring/matriz)</li><li>Descimentação</li></ul></div>
       <div class="box"><b>Estéticas</b><ul><li>Recessão da mucosa, exposição de cinta metálica</li><li>Sombra acinzentada com mucosa fina (&lt; 2 mm) — zircônia/enxerto conjuntivo</li><li>Ausência de papila (“buraco negro”)</li><li>Implante vestibularizado ou raso/profundo demais</li></ul></div>
     </div>
+    <div class="figslot" data-fig="recessao-implante"></div>
   </section>
 
   <section class="sec">

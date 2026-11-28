@@ -464,6 +464,16 @@ select.sel-inline{color:var(--tx);font:inherit;width:100%}
 .cr-l{display:flex;flex-wrap:wrap;gap:6px}
 .cr-l .chip{text-decoration:none;font-size:12px}
 @media (max-width:520px){.cr-row{grid-template-columns:minmax(0,1fr);gap:2px}}
+/* imagens de referência */
+.refimg{margin:14px auto 4px;max-width:640px;background:var(--card2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.refimg img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#000}
+.refimg.tall img{max-height:460px}
+.refimg figcaption{padding:9px 12px 10px;font-size:13.5px;color:var(--tx2)}
+.refimg .credit{display:block;margin-top:4px;font-size:11.5px;color:var(--mut)}
+.refimg .credit a{color:var(--mut)}
+.refgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.refgrid .refimg{margin:14px 0 4px}
+@media (max-width:640px){.refgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -493,6 +503,7 @@ select.sel-inline{color:var(--tx);font:inherit;width:100%}
 <script src="assets/questoes.js"></script>
 <script src="assets/conteudo.js"></script>
 <script src="assets/conteudo2.js"></script>
+<script src="assets/imagens.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

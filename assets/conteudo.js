@@ -39,6 +39,7 @@ const AULAS = [
       <li>Na Suíça, <b>André Schroeder</b> (ITI) descreveu o mesmo fenômeno como “anquilose funcional” e popularizou implantes de <b>um estágio</b> (não submersos).</li>
     </ul>
     <div class="box"><b>Protocolo original de Brånemark</b><ul><li>Implante de titânio <b>usinado</b> (liso), conexão <b>hexágono externo</b>.</li><li><b>Dois estágios</b>: implante submerso, sem carga, por <b>3 meses na mandíbula e 6 meses na maxila</b>; depois reabertura.</li><li>Técnica cirúrgica atraumática (baixa rotação, irrigação) — respeito ao osso vivo.</li></ul></div>
+    <div class="figslot" data-fig="branemark-radiografia-coelho"></div>
   </section>
 
   <section class="sec">
@@ -49,6 +50,7 @@ const AULAS = [
       <div class="box"><b>Clínica (Zarb & Albrektsson)</b><br>Fixação <b>rígida e assintomática</b> de um material aloplástico, mantida no osso durante a carga funcional.</div>
     </div>
     <div class="trap"><b>Pegadinha:</b> se o implante se mexer muito durante a cicatrização, forma-se uma <b>cápsula fibrosa</b> (como uma “pseudoarticulação”) — é <b>fibrointegração</b>, ou seja, <b>falha</b>. Não existe implante “um pouco móvel” que esteja osseointegrado.</div>
+    <div class="figslot" data-fig="histologia-osseointegracao"></div>
   </section>
 
   <section class="sec">
@@ -188,6 +190,7 @@ const AULAS = [
       <li><b>Comprimento</b>: padrão ~8–15 mm; <b>curtos</b> ≤ ~8 mm (extracurtos &lt; 6 mm) evitam enxertos em rebordos baixos.</li>
       <li><b>Nível ósseo (bone level)</b> × <b>nível tecidual (tissue level)</b>: no tissue level há um colar polido que atravessa a mucosa (pensado para 1 estágio).</li>
     </ul>
+    <div class="figslot" data-fig="implante-roscas-macro"></div>
   </section>
 
   <section class="sec">
@@ -216,6 +219,7 @@ const AULAS = [
       <tr><td>Destaque</td><td>Mais estudado, compatível entre marcas</td><td>Equilíbrio</td><td>Estética, estabilidade, platform switching embutido</td></tr>
     </tbody></table>
     <div class="extra"><b>Platform switching:</b> usar pilar de diâmetro <b>menor</b> que a plataforma. A junção pilar–implante (e o infiltrado inflamatório) se afasta da crista óssea → <b>menos remodelação óssea marginal</b>.</div>
+    <div class="figslot" data-fig="platform-switching-rx"></div>
   </section>
 
   <section class="sec">
@@ -233,6 +237,7 @@ const AULAS = [
       <tr><td><b>Kit cirúrgico</b></td><td>Brocas (lança, helicoidal 2,0, piloto 2/3, helicoidal 3,0, escareador), macho de rosca, medidor de profundidade, pino paralelizador, chaves e catraca.</td></tr>
     </tbody></table>
     <div class="trap"><b>Pegadinha clássica:</b> confundir <b>tapa-implante</b> (submerso, 2 estágios) com <b>cicatrizador</b> (exposto, transmucoso). E confundir <b>transferente</b> (vai na boca durante a moldagem) com <b>análogo</b> (vai no modelo).</div>
+    <div class="figslot" data-fig="implante-pilar-coroa"></div>
   </section>`,
   pegadinhas: [
     "Rugosidade ideal é a MODERADA (Sa 1–2 µm), não a máxima: acima de 2 µm a resposta não melhora.",
@@ -412,6 +417,7 @@ const AULAS = [
       <tr class="hl"><td><b>TCFC</b></td><td>3D: altura, <b>espessura</b>, cortes transversais (parassagitais), canal, seio, concavidades</td><td>Dose maior que RX; artefatos de metal; “HU” não calibrados</td></tr>
     </tbody></table>
     <div class="extra"><b>Módulo 3 (I-CAT Vision):</b> software gratuito para abrir o arquivo DICOM e fazer medições: espessura e altura óssea, distância a estruturas nobres, densidade e reconstrução panorâmica/transversal.</div>
+    <div class="figslot" data-fig="tc-planejamento"></div>
   </section>
 
   <section class="sec">
@@ -528,6 +534,7 @@ const AULAS = [
       <div class="con"><b>Limitações</b><ul><li>Erro acumula em arcos totais/edêntulos extensos (“costura” das imagens)</li><li>Sangue, saliva e margens subgengivais atrapalham</li><li>Custo e curva de aprendizado</li></ul></div>
     </div>
     <p>Para implantes usa-se o <b>scan body</b>: o software reconhece seu formato e posiciona o implante virtual (biblioteca do sistema). O modelo é impresso com um <b>análogo digital</b>.</p>
+    <div class="figslot" data-fig="scanner-intraoral"></div>
   </section>
 
   <section class="sec">
