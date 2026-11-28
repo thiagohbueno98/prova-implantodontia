@@ -546,7 +546,7 @@ const NUMEROS = [
   ["Tema 8", "Torque de pilar", "conforme fabricante (geralmente 20–35 Ncm) + reaperto", ""],
   ["Tema 8", "Papel carbono", "12 µm", ""],
   ["Tema 9", "Micromovimento tolerado", "~50–150 µm", "acima → fibrose"],
-  ["Tema 9", "Cantilever (mandíbula)", "≤ ~1,5 × A-P", ""],
+  ["Tema 9", "Cantilever (mandíbula)", "≤ ~1,5 × A-P", "Misch admite até 2,5 × com fatores de força baixos (máx. 2 pônticos)"],
   ["Tema 9", "Mobilidade dente × implante", "~25–100 µm × ~3–5 µm", ""],
   ["Tema 10", "Peri-implantite sem exame prévio", "SS/supuração + PS ≥ 6 mm + osso ≥ 3 mm", "Workshop 2017"],
   ["Tema 10", "CIST", "A ≤ 3 mm · A+B 4–5 · A+B+C > 5 (osso ≤ 2) · +D (osso > 2)", "Lang"]
