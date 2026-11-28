@@ -29,7 +29,7 @@ html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 Inter,syst
 </form></div>
 <script>
 (function () {
-  var META = {"salt":"Fny7xIs0ekmeVcfnO+fIuQ==","iter":250000}, KEY = 'implanto_site_key', key = null, site = null, cache = {};
+  var META = {"salt":"8rjGlIrPyT/AjEjWkgnRIw==","iter":250000}, KEY = 'implanto_site_key', key = null, site = null, cache = {};
   var u8 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
   function get(p) { return fetch(p).then(function (r) { if (!r.ok) throw new Error(p); return r.arrayBuffer(); }); }
   function open(buf) { var b = new Uint8Array(buf); return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, key, b.slice(12)); }
