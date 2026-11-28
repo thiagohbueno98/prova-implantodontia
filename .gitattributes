@@ -1,0 +1,4 @@
+assets/livro/*.bin binary
+*.jpg binary
+*.gif binary
+*.webp binary
