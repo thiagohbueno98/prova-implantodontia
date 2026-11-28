@@ -71,8 +71,8 @@ function conexSVG(k) {
   const cm = `<path d="M92 70 L128 70 L120 130 L100 130 Z" class="abut"/><rect x="88" y="22" width="44" height="48" rx="3" class="abut"/><rect x="104" y="130" width="12" height="24" class="scr"/>`;
   const lab = { HE: 'hexágono externo', HI: 'hexágono interno', CM: 'cone interno' }[k];
   return `<svg class="chart conx" viewBox="0 0 220 250" role="img" aria-label="${CONEX[k].nome}">${body}${{ HE: he, HI: hi, CM: cm }[k]}
-    <text x="186" y="40" class="tick" text-anchor="middle">pilar</text><text x="186" y="150" class="tick" text-anchor="middle">implante</text>
-    <text x="110" y="246" class="ptl" text-anchor="middle">${lab}</text>${k !== 'CM' ? '<text x="30" y="74" class="tick" fill="var(--no)">microgap</text>' : '<text x="20" y="74" class="tick">sem degrau</text>'}</svg>`;
+    <text x="186" y="40" class="tick" text-anchor="middle">pilar</text><text x="166" y="154" class="tick" text-anchor="start">implante</text>
+    <text x="110" y="246" class="ptl" text-anchor="middle">${lab}</text><line x1="50" y1="70" x2="66" y2="70" class="gd"/>${k !== 'CM' ? '<text x="48" y="74" class="tick" text-anchor="end" style="fill:var(--no)">microgap</text>' : '<text x="48" y="74" class="tick" text-anchor="end">sem degrau</text>'}</svg>`;
 }
 LAB.conexoes = el => {
   let k = 'HE';
