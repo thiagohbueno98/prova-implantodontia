@@ -132,7 +132,7 @@ const LIVRO = {
     <h3>📖 No livro de referência</h3>
     <p class="note">${LIVRO_REF}. Páginas pela numeração impressa.</p>
     <ul class="livro-caps">${L.caps.map(([c, t, p]) => `<li><b>Cap. ${c}</b> — ${t} <span class="pg">p. ${p}</span></li>`).join('')}</ul>
-    ${L.figs ? `<h4>Figuras para olhar</h4><ul class="livro-figs">${L.figs.map(([f, p, d]) => `<li><b>${f}</b> <span class="pg">p. ${p}</span> — ${d}</li>`).join('')}</ul>` : ''}
+    ${L.figs ? `<h4>Figuras para olhar</h4><ul class="livro-figs">${L.figs.map(([f, p, d]) => `<li><b>${f}</b>${f.startsWith('p.') ? '' : ` <span class="pg">p. ${p}</span>`} — ${d}</li>`).join('')}</ul>` : ''}
     ${L.nota ? `<div class="ler"><b>Atenção:</b> ${L.nota}</div>` : ''}
   </section>`;
   });
