@@ -81,6 +81,7 @@ function fillFigs(el) {
     const ks = s.dataset.fig.split(/\s+/).filter(k => typeof REFIMG !== 'undefined' && REFIMG[k]);
     if (ks.length) s.innerHTML = ks.length > 1 ? `<div class="refgrid">${ks.map(refFig).join('')}</div>` : refFig(ks[0]);
   });
+  if (typeof fillLivroPriv === 'function') fillLivroPriv(el);
 }
 
 /* =====================================================================

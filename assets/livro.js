@@ -2,9 +2,13 @@
 /* =====================================================================
    Onde ler cada tema no livro de referência:
    Misch CE. Implantes Dentais Contemporâneos. 3ª ed. Rio de Janeiro: Elsevier, 2008.
-   Só indica capítulos, páginas (numeração impressa) e figuras — nada do livro é
-   reproduzido aqui. Acrescenta um bloco "📖 No livro" ao fim de cada resumo.
+   Este arquivo (público) só indica capítulos, páginas (numeração impressa) e
+   figuras. Acrescenta um bloco "📖 No livro" ao fim de cada resumo.
+   Figuras e trechos do livro ficam na parte privada, cifrada com senha
+   (assets/livro/*.bin, aberta por livro-priv.js; gerada por tools/build-livro.mjs).
    ===================================================================== */
+// temas que têm figuras/trechos na parte privada
+const LIVRO_PRIV = ['Tema 2', 'Tema 4', 'Tema 6', 'Tema 7', 'Tema 8', 'Tema 9', 'Tema 10'];
 const LIVRO_REF = 'Misch CE. <i>Implantes Dentais Contemporâneos</i>, 3ª ed. Elsevier, 2008';
 
 const LIVRO = {
@@ -134,6 +138,7 @@ const LIVRO = {
     <ul class="livro-caps">${L.caps.map(([c, t, p]) => `<li><b>Cap. ${c}</b> — ${t} <span class="pg">p. ${p}</span></li>`).join('')}</ul>
     ${L.figs ? `<h4>Figuras para olhar</h4><ul class="livro-figs">${L.figs.map(([f, p, d]) => `<li><b>${f}</b>${f.startsWith('p.') ? '' : ` <span class="pg">p. ${p}</span>`} — ${d}</li>`).join('')}</ul>` : ''}
     ${L.nota ? `<div class="ler"><b>Atenção:</b> ${L.nota}</div>` : ''}
+    ${LIVRO_PRIV.includes(a.id) ? `<div class="livro-priv" data-tema="${a.id}"></div>` : ''}
   </section>`;
   });
 })();
